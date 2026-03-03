@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap');
+
+body{
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+
+:root{
+
+/* ===== 主色Brand ===== */
+--primary:#2D6A4F;
+--primary-light:#40916C;
+--primary-dark:#1B4332;
+--primary-cool:#7ba392;
+
+/* ===== 輔助色Secondary ===== */
+--secondary:#74C69D;
+--secondary-soft:#B7E4C7;
+--secondary-pale:#D8F3DC;
+
+/* ===== 點綴色Accent ===== */
+--accent:#2A9D8F;
+--accent-light:#76C7C0;
+--accent-soft:#E0FBFC;
+
+/* ===== 背景色Background ===== */
+--bg-main:#F6FFF8;
+--bg-section:#ECFDF5;
+--bg-card:#FFFFFF;
+--bg-soft:#E8F5E9;
+
+/* ===== 文字色Text ===== */
+--text-main:#1B4332;
+--text-secondary:#344E41;
+--text-muted:#6C757D;
+--text-light:#FFFFFF;
+
+/* ===== 按鈕色CTA ===== */
+--cta:#40916C;
+--cta-hover:#2D6A4F;
+--cta-active:#1B4332;
+
+/* ===== 狀態色Status ===== */
+--success:#52B788;
+--warning:#F4A261;
+--error:#E76F51;
+--info:#48CAE4;
+
+/* 陰影（Elevation） */
+--shadow-soft: rgba(0,0,0,0.05);
+--shadow-medium: rgba(0,0,0,0.12);
+--shadow-strong: rgba(0,0,0,0.25);
+
+/* 自然系綠陰影（特色） */
+--shadow-green-soft: rgba(45,106,79,0.15);
+--shadow-green-deep: rgba(27,67,50,0.25);
+}
