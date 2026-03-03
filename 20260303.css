@@ -44,14 +44,13 @@ body{
 --success:#52B788;
 --warning:#F4A261;
 --error:#E76F51;
---info:#48CAE4;
 
 /* 陰影（Elevation） */
 --shadow-soft: rgba(0,0,0,0.05);
 --shadow-medium: rgba(0,0,0,0.12);
 --shadow-strong: rgba(0,0,0,0.25);
-
+--shadow-green-deep: rgba(27,67,50,0.25);
 /* 自然系綠陰影（特色） */
 --shadow-green-soft: rgba(45,106,79,0.15);
---shadow-green-deep: rgba(27,67,50,0.25);
+
 }
